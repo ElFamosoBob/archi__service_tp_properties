@@ -1,0 +1,1 @@
+# archi__service_tp_properties
